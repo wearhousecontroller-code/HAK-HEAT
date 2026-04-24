@@ -1,0 +1,6 @@
+{
+  "name": "TeleBroadcast",
+  "description": "A centralized dashboard for broadcasting announcements to Telegram groups with automatic group discovery and media support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
